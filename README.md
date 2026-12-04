@@ -215,6 +215,11 @@ Example future routing:
 
 > 5M-piece order → 40% Bangladesh + 30% Vietnam + 20% India + 10% Turkey based on cost, capacity, lead time, tariff and risk.
 
+## Ideathon Bangladesh 2026 — team and pitch pack
+
+- [30-slide Bengali team presentation](docs/IDEATHON_PITCH_30_SLIDES_BN.md) — slide-by-slide narrative, speaker notes, team rehearsal rules and judge Q&A
+- [Competitive strategy and differentiation (Bengali)](docs/COMPETITIVE_STRATEGY_2026-12_BN.md) — competitor reality, positioning, proof metrics, pilot wedge and funding plan
+
 ## Repository map
 
 - [`RESUME_HERE.md`](RESUME_HERE.md) — current production-readiness handoff and remaining live gates
